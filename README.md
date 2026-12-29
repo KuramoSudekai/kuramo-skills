@@ -1,0 +1,15 @@
+# Kuramo Skills
+
+Agent skills by Kuramo Sudekai. Each folder is one skill: a `SKILL.md` playbook plus `skill.yaml` metadata. Install by copying the folder into your agent's skills directory.
+
+## Skills
+
+- **serialized-fiction-publishing** — Run a serialized web novel across platforms: market and title research, character-name registry, anti-template prose, cross quality check on every chapter, cover gate, contract gate, and verified publishing.
+- **pr-social-automation** — Run PR.SOCIAL earning tasks as a managed system: one-time setup, daily scheduled batch, pay-per-minute task ranking, human-paced actions, dashboard verification, and honest balance reporting.
+
+## Rules these skills share
+
+- Verify from the live dashboard, never from claims.
+- Stop on platform warnings instead of pushing through them.
+- No income promises. Small balances are not income until withdrawable.
+- Passwords, OTPs, and tokens never travel through chat.

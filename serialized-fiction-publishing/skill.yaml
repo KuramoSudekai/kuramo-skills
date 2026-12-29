@@ -1,0 +1,156 @@
+name: serialized_fiction_publishing
+title: Serialized Fiction Publishing
+description: Plan, write and publish a serialized novel on a fiction platform, choosing what sells, researching
+  title originality first, keeping character names unique across novels, verifying the author account
+  and login route, cross quality checking every chapter including old stock, testing the team before automation,
+  contacting editors before registering, and clearing exclusivity terms before the author signs.
+category: Writing
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  needs_review: false
+  evidence_handles:
+  - message:658e5106-219a-4f77-a26a-26cf7378eee8
+  - message:c72a2a75-89f0-4e92-8dc5-f21de938e353
+  - message:6a30d807-a97c-4a8e-b49c-1c36ae60016b
+  - message:9c3c4f1a-6a16-46d7-94e0-0c526f9c9fea
+  - message:fb786691-fb9d-45ee-b585-221f87fe312a
+  - message:441a79e7-a4a1-4972-95fc-9aaba2f56f42
+  - message:d32533d0-0d75-460d-84c9-c242ff6536a5
+  - message:2b101d0d-fc2a-4b81-894d-29eb34358dde
+  - message:e25cc18d-25d8-44cc-bc5e-e0948d29600d
+  - message:317f1193-e775-4fce-a716-bd5b7df59a7d
+  - message:233eba80-7b9c-4e7f-b5f1-450b2e1cf310
+  - message:81a16063-3656-4d46-95c8-0f010f0b47cd
+  - message:c243e059-1a57-4dba-b024-619ffb69ff63
+  - message:56070892-2cf5-4cd3-96d1-a450c5b005ba
+  - message:31d3ae68-bd93-4e66-8682-cbe02740b72c
+  - message:dec58ca3-e947-4b1e-b1dc-05fb06ef29ac
+  - message:a50a715e-a796-4181-b83d-12d9fbaa96e6
+  - message:ba79e3b2-6ba4-40df-b20d-5d0ff320e6f1
+  - message:871cc81b-5c59-482e-ada6-fdfc76bae335
+  - message:41d6bd5d-700f-4cb2-b23d-971ad05c4653
+  - message:1e64766b-b510-42e4-a8d-503b03b24bfd
+  - message:303eb4a2-50ee-4259-b1d3-9b9de2676507
+  - message:274c3741-ad12-45dd-8506-fd5e1b29ee8
+  - message:c15c9785-81ca-4eac-9d26-5eaf4dc89602
+  - message:e85de199-67f6-458b-a246-9d610703d392
+  - message:72a42b6b-1168-47b0-be82-8ce54e1dcc34
+  - message:99a5943e-e1f0-43ef-a350-11d555d3ca83
+  - message:e0a09370-56d8-4a4d-8f15-b823493f4e93
+  - message:4eef31d4-d29b-477b-b62b-dad84f53f764
+  - message:64ccf4b0-9588-4b88-b3dd-d23ce1ac9257
+  - message:26c142f8-e80a-4e7f-978f-3b019188cb6b
+  - message:7b9b558c-1dc8-4730-bdee-e1ce821a1ae8
+  - message:5952dce0-94b2-449f-8edb-41629e7ecb18
+  - message:9df64de8-40da-4772-9c1e-f3cbd11e1ce7
+  - message:7b7b1d1e-a54d-405a-953d-9f981135ed96
+  - message:9ab694d9-06b7-4031-8f88-b7c381d28312
+  - message:afc99c34-20df-4d83-9b0c-8507dfe5264a
+  - message:f97271f5-c08c-4835-9e83-c9608212f902
+  - message:eebc9d67-8b13-45e4-a264-18eb9c59373f
+  - message:d081e511-4c68-4a00-a5bf-77444a7cabc6
+  - message:273cd22d-a1b3-4ac7-8787-a69057a7fcf6
+  - message:6d60b3b0-f30d-406d-a044-fa8e3efd24e9
+  - message:88859d1e-80f2-46e4-875e-2b4ecb616fcd
+  - message:c5e035ec-2c1a-4085-8718-36e54304cccd
+  - message:375b9a45-d215-4a13-8862-126da1d57f8f
+  - message:74c26fba-5ac0-4b99-9776-5332f3c370fd
+  - message:1fd41166-9a42-440c-a100-1beed63828fd
+  - message:829a3a95-ca4b-4f0b-b3ee-4c559d6e8b6b
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 30 days after install, every serialized fiction project starts from researched
+      platform demand with a ranked recommendation, every draft is self criticized for stiff template
+      or machine sounding prose and compared against an independent critic before delivery, and nothing
+      is published or signed until exclusivity, copyright, revenue and exit terms are proven from the
+      platform terms or a sample contract with unclear points asked of the admin in writing. Every cover
+      passes competitor comparison, independent critique and platform size and placement checks before
+      publishing, the author profile and chapter minimums are verified live, moderation risk is stated
+      with a closed fallback cover ready, rejection causes are read from the platform notice before resubmitting,
+      and zero reader coin balances are never explained by guesswork. Every title clears an originality
+      search before the title is created, every cover passes a zoomed hand and face check with no template
+      couple repeat, rich contrasting title colour in the approved font style, native high resolution
+      export, a readable actual catalogue thumbnail preview, the author name left off when it crowds the
+      title, a final neat text quality check on the exact file, and the exact locked profile photo showing.
+      Every character name is checked against one registry across all novels before use with no repeat
+      across novels and no mid series rename of a published name, every chapter including old stock passes
+      independent cross quality check with word count measured against the platform minimum before upload
+      and honest per platform pass or fail reporting, no zero defect claim is made without that check
+      on the exact chapter, the automation team passes a real chapter test and a retest when ordered before
+      automation starts, and the author signs contracts themselves after the hard terms are stated. Every
+      platform visit verifies the author account ID, display name, existing books and login route before
+      creating, publishing or reporting status, an empty first story dashboard stops the run, reader wallet
+      balances are never reported as author earnings, and standing login permission is used through the
+      secure flow without waiting while contract, identity and payment steps still stop for the user.
+      Every new platform starts with an editor inquiry shown to the user with a plain summary before first
+      contact and before registering, and a bounced editor email is recorded as not awaiting reply in
+      the same turn, with a second bounce leading to a recorded skip that is not re offered.
+    window_days: 30
+  rationale: On 2026-12-24 the user registered on a fiction platform and asked for help becoming a professional
+    writer (message 658e5106-219a-4f77-a26a-26cf7378eee8), ordered the arrangement set by what sells (message
+    c72a2a75-89f0-4e92-8dc5-f21de938e353), asked whether the writing was stiff (message 6a30d807-a97c-4a8e-b49c-1c36ae60016b),
+    ordered the writing method examined and criticized for template copywriting or machine visible prose
+    (message 9c3c4f1a-6a16-46d7-94e0-0c526f9c9fea), ordered a revision compared against another model
+    result (message fb786691-fb9d-45ee-b585-221f87fe312a), ordered exclusivity and copyright terms read
+    (message 441a79e7-a4a1-4972-95fc-9aaba2f56f42) and ordered the platform asked directly (message d32533d0-0d75-460d-84c9-c242ff6536a5).
+    Skill search for serialized novel publishing and exclusivity returned social publishing, contract
+    audit and generic writing skills, none covering market led serial planning, anti template prose critique
+    with independent comparison, or clearing exclusivity and copyright before publishing. This new managed
+    skill records that method without platform names, pen names or account details. On 2026-12-25 the
+    user asked whether the cover had passed quality and critic review (message 2b101d0d-fc2a-4b81-894d-29eb34358dde),
+    ordered competitor covers compared (message e25cc18d-25d8-44cc-bc5e-e0948d29600d) and platform size
+    and title placement checked so nothing is cropped (message 317f1193-e775-4fce-a716-bd5b7df59a7d),
+    asked whether the profile was filled (message 233eba80-7b9c-4e7f-b5f1-450b2e1cf310), set an explicit
+    adult content direction to follow (message 81a16063-3656-4d46-95c8-0f010f0b47cd), then asked the cause
+    of a cover rejection (message c243e059-1a57-4dba-b024-619ffb69ff63), whether other covers were equally
+    explicit (message 56070892-2cf5-4cd3-96d1-a450c5b005ba), and why reading coins stayed at zero (message
+    31d3ae68-bd93-4e66-8682-cbe02740b72c). The skill cleared contract terms and prose but had no cover,
+    platform specification, profile, chapter minimum or moderation gate. This update adds that gate without
+    platform names, pen names or account details. On 2026-12-26 the user ordered a cover polished more
+    professionally with font style, sentence placement and colour that are not stiff or template (message
+    dec58ca3-e947-4b1e-b1dc-05fb06ef29ac), asked whether the man and woman photo was the same template
+    again (message a50a715e-a796-4181-b83d-12d9fbaa96e6), judged the remake defective and ordered a stronger
+    image tool with luxurious creative title colour (message ba79e3b2-6ba4-40df-b20d-5d0ff320e6f1), then
+    found the text colour still pale and faded (message 871cc81b-5c59-482e-ada6-fdfc76bae335) and the
+    author name text messy (message 41d6bd5d-700f-4cb2-b23d-971ad05c4653). The user asked whether title
+    and cover were confirmed unlike others (message 1e64766b-b510-42e4-a8d-503b03b24bfd) and set the rule
+    that title originality is researched before a title is created (message 303eb4a2-50ee-4259-b1d3-9b9de2676507).
+    On a second platform the same day the user found a defective lower hand on the cover (message 274c3741-ad12-45dd-8506-fd5e1b29ee8),
+    a title unreadable in the catalogue screenshot (message c15c9785-81ca-4eac-9d26-5eaf4dc89602), ordered
+    the author name dropped when it disturbs the title (message e85de199-67f6-458b-a246-9d610703d392),
+    judged the enlarged title font stiff against the earlier style (message 72a42b6b-1168-47b0-be82-8ce54e1dcc34),
+    demanded high definition quality (message 99a5943e-e1f0-43ef-a350-11d555d3ca83), rejected a wrong
+    profile photo for the usual one (message e0a09370-56d8-4a4d-8f15-b823493f4e93), and ordered every
+    delivery checked for quality with every line of text neat and not messy (message 4eef31d4-d29b-477b-b62b-dad84f53f764).
+    The cover gate compared competitors and platform size but never researched title originality first,
+    zoomed hands, varied template people, checked title contrast, thumbnail legibility, native resolution,
+    author name crowding or the exact locked profile photo. This update adds those checks without platform
+    names, pen names or account details. On 2026-12-27 the user asked whether every platform upload was
+    done (message 64ccf4b0-9588-4b88-b3dd-d23ce1ac9257), asked whether everything had passed quality check
+    with no defects (message 26c142f8-e80a-4e7f-978f-3b019188cb6b) and ordered it recorded and held in
+    mind, not flattery (message 7b7b1d1e-a54d-405a-953d-9f981135ed96), after old stock had uploaded without
+    a fresh cross check and only one platform had full two layer checking. The user then ordered an automation
+    team built by division and skill, tested on real work, with automation only after passing a high quality
+    test (message 5952dce0-94b2-449f-8edb-41629e7ecb18), ordered another test round (message 9df64de8-40da-4772-9c1e-f3cbd11e1ce7),
+    asked whether renaming a repeated character would damage the story (message 7b7b1d1e-a54d-405a-953d-9f981135ed96),
+    ordered that name mistake never repeated and recorded (message 9ab694d9-06b7-4031-8f88-b7c381d28312),
+    approved automation starting after the second round passed (message afc99c34-20df-4d83-9b0c-8507dfe5264a),
+    signed a contract stating awareness of the risk (message f97271f5-c08c-4835-9e83-c9608212f902), and
+    ordered a hung author login closed and retried (message eebc9d67-8b13-45e4-a264-18eb9c59373f). The
+    skill checked prose, covers and terms but had no character name registry, no cross quality check for
+    old stock, no team test gate before automation, no author signs rule and no hung login recovery. This
+    update adds those gates without platform names, pen names, character names or account details. On
+    2026-12-28 the user confirmed automation should log in with the password already given without waiting,
+    including needed browsers, then found the author missing on a phone app and confirmed that signing
+    in with a search account and with email on the same address does not make the same account. The skill
+    checked chapters, covers and terms but never verified which account or login route owned the books,
+    so an empty account could have received a duplicate story. The same day the user ordered the editor
+    asked first with a sample prepared, confirmed email first rather than registering directly, asked
+    what the email said in plain language before approving it, ordered a resend after a bounce, and skipped
+    the platform after the second bounce. This update adds account identity verification, standing login
+    scope, editor first contact and bounce handling without naming platforms, accounts or addresses.
+  review_after: '2027-01-27T19:27:00+00:00'
+  reviewed_at: '2026-12-28T19:27:00+00:00'
+  run_id: sirun_20261229_fiction_account_identity_editor_first

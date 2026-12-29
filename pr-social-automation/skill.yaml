@@ -1,0 +1,15 @@
+name: pr_social_automation
+version: 1.0.0
+description: Run PR.SOCIAL earning tasks as a managed system - account gate, pay-per-minute task ranking, human-paced batches, content task packages, dashboard verification, daily ledger, and honest balance reporting.
+type: text
+runtime: none
+created: 2026-12-29
+trial_review: 2027-03-29
+notes: >
+  Freer variant requested by the user 2026-12-29, separate from his personal
+  strict rules (device-browser only, max 5 follows, manual continue). This
+  skill allows larger approved batches, mixed task types, scheduling of
+  checks, and standing posting permission when the user grants it. Hard
+  limits remain: one account per person, no paid-view automation, no
+  deposit/purchase tasks, stop on any platform warning, never unfollow
+  completed tasks, passwords only through secure flow.
