@@ -38,6 +38,19 @@ Run PR.SOCIAL earning tasks as a managed system instead of manual tapping: check
 - Stop the batch immediately on any platform warning, action block, captcha loop, or login challenge, and report the exact message. Continuing through a warning is how accounts die.
 - Never unfollow or unlike completed task actions to recycle them. Completed means completed.
 
+## Comment tasks
+
+- Instagram Comment tasks are part of the automation when the owner approves them, alongside Follow tasks. Verified live on 30 Dec 2026: a comment campaign paid $0.0057 per task, far above a Follow, but slots were taken by other users within seconds and both attempts were rejected with "all slots taken", so zero comment tasks completed that day. Treat comment slots as a race: start immediately when one appears, and record a lost slot as attempted-but-rejected, never as completed.
+- Comment briefs are not free text. The flow is: copy the exact comment text PR.SOCIAL provides, open the post, post that exact text from the task account, then upload a full-screen unedited screenshot showing the comment on the named page. Never edit the screenshot, never substitute your own wording when the brief supplies text, and skip the task if the supplied text is misleading, abusive, or forbids required disclosure.
+- When the brief does allow free text, write a short natural comment matching the post, in the post's language, varied every time, no template repetition, no links, no income promises.
+- Pace comment tasks in small batches of at most 5, with irregular pauses of roughly 10-20 seconds, mixed with Follow tasks where sensible so the pattern does not read as a script. Stop on any platform warning, captcha loop, or verification challenge.
+- Verify each comment task on the dashboard afterwards: paid, under review, rejected, or slot lost. A comment visible on Instagram without a PR.SOCIAL record earns nothing and is reported as unrecorded, not completed.
+
+## Like tasks
+
+- Instagram Like tasks are part of the automation when the owner approves them, alongside Follow and Comment. Verified live on 30 Dec 2026: one Like task paid $0.001, completed and verified under review on the dashboard. Likes are simple but pay the least, so rank them below Comment and Follow by pay per minute and use them to fill gaps when Follow slots are exhausted.
+- Never unlike a completed Like task to recycle it. Verify each Like on the dashboard afterwards: paid, under review, or rejected.
+
 ## Content tasks
 
 - For posting tasks, prepare the media and caption first, quality-check the exact file and text, and show the user the finished package before posting unless the user has granted standing posting permission for this platform.
@@ -63,6 +76,14 @@ Run PR.SOCIAL earning tasks as a managed system instead of manual tapping: check
 Before every batch, confirm in order: account state read from the dashboard, connected social account matches the recorded task account, task list filtered to free completable tasks, batch size and pace approved by the owner, no active warning or block on the account, and the ledger open to record results. Any unchecked item stops the batch before it starts.
 
 Comments and posts drafted by the agent wait in an approval queue unless the owner granted standing permission. Sensitive steps always stop for the owner: login challenges, account linking, withdrawal, payment details, and any request for password, OTP, seed phrase, cookie, or token, none of which are ever stored or repeated.
+
+## Bot verification and slot races
+
+- A stuck bot verification (Cloudflare or similar) is a stop sign for that route, not a puzzle to brute-force. Verified live 29-30 Dec 2026: the cloud browser repeatedly failed PR.SOCIAL human verification, while the owner's phone in-app browser, where the session already lives, worked. Run PR.SOCIAL in the owner's device browser when their session lives there, never move a stuck login to another browser or account to get around verification, and never create a second account because verification is stuck.
+- Linking verification is separate from bot verification: a bio code that will not pass is fixed by checking the code is exact in the task account bio and pressing the platform Check once, then reporting the verbatim result. Repeated Check presses, relinking, or deleting the attempt need the owner's decision.
+- Slots are a race. "All slots taken" on Start means another user took the slot in seconds; it is not a block and not a completed task. Reload the task list and try the next task instead of stopping at the first rejection. Stop only after several reloads show Follow, Comment and Like all exhausted, or a real warning appears.
+- Tasks refill through the day as advertisers add slots; there is no official refill hour. An empty list now is not proof the day is over. Report the balance, under-review count, and that the owner can say "gas" again later.
+- Withdrawal facts verified 29 Dec 2026: USDT BEP20 minimum $0.10 with no fee was the cheapest route, a five-minute security delay applies before the payout queue, and the form accepts whole cents only. Always recheck methods, minimums and fees on the live page before withdrawing, and withdraw only on the owner's explicit decision to their own wallet.
 
 ## Failure handling
 
