@@ -7,6 +7,8 @@ Agent skills by Kuramo Sudekai. Each folder is one skill: a `SKILL.md` playbook 
 - **serialized-fiction-publishing** — Run a serialized web novel across platforms: market and title research, character-name registry, anti-template prose, cross quality check on every chapter, cover gate, contract gate, and verified publishing.
 - **pr-social-automation** — Run PR.SOCIAL earning tasks as a managed system: one-time setup, daily scheduled batch, pay-per-minute task ranking, human-paced actions, dashboard verification, and honest balance reporting.
 
+- **earning-opportunity-ledger** — Verify airdrop, quest, survey, microtask and contest claims on the official page, record every worked opportunity in one ledger (category, task, origin, result), rotate lookalike microtask platforms by eligibility and proof, and track every withdrawal until arrival is proven.
+
 ## Rules these skills share
 
 - Verify from the live dashboard, never from claims.

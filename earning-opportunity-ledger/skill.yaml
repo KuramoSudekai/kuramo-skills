@@ -1,0 +1,10 @@
+name: earning_opportunity_ledger
+version: 1.0.0
+description: Verify airdrop, quest, survey, microtask and contest claims on the official page and against the real competitor field, record every worked opportunity in one ledger with category, task, origin and result, rotate lookalike microtask platforms by eligibility and proof, work a ranked queue naming the next step, and track every withdrawal until arrival is proven on the destination.
+type: text
+runtime: none
+created: 2027-01-01
+notes: >
+  Text-only playbook. Keep credentials, one-time codes, identity numbers and
+  wallet secrets out of the ledger. Never buy an account, deposit, or pay a
+  fee to unlock a free offer. Points and unproven balances are not money.
