@@ -1,0 +1,11 @@
+name: short_clip_storyboard
+version: 1.0.0
+description: Make free 15-second vertical short clips with Gemini storyboard text and 3D storyboard image plus Google Vids at vids.new portrait 1080p, with verified free limits, fact checking, word-per-second scripts, timestamp prompts, 4x15 continuity chains, voiceover and subtitle rules, brand/IP safety, QC and phone checklist.
+type: text
+runtime: none
+created: 2027-01-01
+notes: >
+  Text-only playbook. Free tiers are capped and change; check the quota in
+  the account before generating. No income or viral promises. Use generic
+  original characters, no brand logos or famous characters. Never create
+  extra accounts to dodge limits.

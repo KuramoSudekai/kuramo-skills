@@ -9,6 +9,8 @@ Agent skills by Kuramo Sudekai. Each folder is one skill: a `SKILL.md` playbook 
 
 - **earning-opportunity-ledger** — Verify airdrop, quest, survey, microtask and contest claims on the official page, record every worked opportunity in one ledger (category, task, origin, result), rotate lookalike microtask platforms by eligibility and proof, and track every withdrawal until arrival is proven.
 
+- **short-clip-storyboard** — Make free 15-second vertical short clips with a Gemini storyboard and 3D storyboard image plus Google Vids at vids.new (portrait, 1080p), with verified free limits, fact checking, timestamp prompts, 4x15 continuity chains, voiceover/subtitle rules, brand/IP safety, QC and a phone checklist.
+
 ## Rules these skills share
 
 - Verify from the live dashboard, never from claims.
